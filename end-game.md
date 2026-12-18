@@ -1,4 +1,4 @@
-# 加密大结束日
+# 大结束日
 
 「Last night～ hoo woo woo～  
 I stuck in my brain hole.」
@@ -76,6 +76,8 @@ I stuck in my brain hole.」
 「礼拜三怎么了？」  
 局长面露难色。  
 「It's business time.」一名来自新西岭的记者替他回答了这个问题。
+
+*** 
 
 人类迫切需要一种新的加密方式。
 
